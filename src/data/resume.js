@@ -155,7 +155,7 @@ export const skillGroups = [
   ['Frameworks & UI', ['React.js', 'Angular', 'Next.js', 'Redux', 'Material UI', 'Tailwind CSS', 'React Hooks', 'React Hook Form', 'React Router', 'React Query']],
   ['APIs & data', ['REST APIs', 'GraphQL', 'gRPC', 'Axios', 'JSON', 'Short polling', 'WebSockets', 'Server-sent events', 'AG Grid', 'AG Grid Tree Data']],
   ['Testing & tools', ['Jest', 'React Testing Library', 'Git', 'GitHub', 'Postman', 'Jira', 'Lighthouse', 'Sentry', 'OpenReplay', 'Pendo', 'Pusher']],
-  ['Architecture & performance', ['Component architecture', 'State management', 'Lazy loading', 'Code splitting', 'Responsive design', 'Accessibility', 'Form validation', 'Performance optimization']],
+  ['Architecture & performance', ['State management', 'Lazy loading', 'Code splitting', 'Responsive design', 'Form validation']],
   ['Backend exposure', ['Node.js', 'Express.js', 'MySQL']],
-  ['System design', ['System design fundamentals', 'Scalable applications']],
+  ['System design', ['Frontend system design (FSD)', 'High-level design (HLD)', 'Low-level design (LLD)', 'Security', 'Performance optimization', 'Databases & caching', 'Accessibility', 'Atomic design', 'Component architecture', 'Application architecture', 'Scalable applications']],
 ]
