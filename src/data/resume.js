@@ -157,9 +157,6 @@ export const skillGroups = [
   ['Testing & tools', ['Jest', 'React Testing Library', 'Git', 'GitHub', 'Postman', 'Jira', 'Lighthouse', 'Sentry', 'OpenReplay', 'Pendo', 'Pusher']],
   ['Architecture & performance', ['Component architecture', 'State management', 'Lazy loading', 'Code splitting', 'Responsive design', 'Accessibility', 'Form validation', 'Performance optimization']],
   ['Backend exposure', ['Node.js', 'Express.js', 'MySQL']],
-]
-
-export const learningSkillGroups = [
   ['System design', ['System design fundamentals', 'Scalable applications']],
   ['API integrations', ['GraphQL', 'gRPC', 'Short polling', 'WebSockets', 'Server-sent events']],
 ]

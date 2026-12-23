@@ -231,5 +231,3 @@ h3 { font-size: 26px; letter-spacing: -.045em; line-height: 1.2; }
 .project-details li::marker, .product-points li::marker { color: var(--lavender); }
 .project-links { display: flex; flex-wrap: wrap; gap: 18px; margin-top: auto; }
 .product-points { color: var(--muted); line-height: 1.6; font-size: 14px; }
-.skill-card--learning { border-color: #555078; }
-.skill-card--learning .card-label { margin-bottom: 7px; }
