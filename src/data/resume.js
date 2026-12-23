@@ -159,7 +159,7 @@ export const skillGroups = [
   ['Backend exposure', ['Node.js', 'Express.js', 'MySQL']],
 ]
 
-export const learningTopics = [
-  ['System design', 'Learning system design fundamentals and how to reason about scalable applications.'],
-  ['API integrations', 'Exploring GraphQL, gRPC, short polling, WebSockets, and server-sent events.'],
+export const learningSkillGroups = [
+  ['System design', ['System design fundamentals', 'Scalable applications']],
+  ['API integrations', ['GraphQL', 'gRPC', 'Short polling', 'WebSockets', 'Server-sent events']],
 ]
