@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { education, experience, products, profile, projects } from './data/resume.js'
+import { education, experience, learningTopics, products, profile, projects, skillGroups } from './data/resume.js'
 
 const currentYear = new Date().getFullYear()
 
@@ -119,13 +119,6 @@ function ProjectArt({ index }) {
   )
 }
 
-const skillGroups = [
-  ['Languages', ['JavaScript', 'TypeScript', 'HTML5', 'CSS3']],
-  ['Frameworks & UI', ['React', 'Angular', 'Next.js', 'Redux', 'Material UI', 'React Hook Form']],
-  ['APIs & data', ['REST APIs', 'Axios', 'AG Grid', 'WebSockets', 'Node.js', 'MySQL']],
-  ['Testing & tools', ['Jest', 'React Testing Library', 'Git', 'Sentry', 'OpenReplay', 'Pendo', 'Lighthouse']],
-]
-
 export default function App() {
   return (
     <>
@@ -166,7 +159,14 @@ export default function App() {
                   <h3>{project.name}</h3>
                   <p className="project-card__description">{project.points[0]}</p>
                   <p className="stack">{project.stack}</p>
-                  <a className="text-link" href={project.live_demo} target="_blank" rel="noreferrer">Visit live demo <Icon name="diagonal" size={17}/></a>
+                  <details className="project-details">
+                    <summary>Project details</summary>
+                    <ul>{project.points.slice(1).map(point => <li key={point}>{point}</li>)}</ul>
+                  </details>
+                  <div className="project-links">
+                    <a className="text-link" href={project.live_demo} target="_blank" rel="noreferrer">Visit live demo <Icon name="diagonal" size={17}/></a>
+                    <a className="text-link" href={project.github} target="_blank" rel="noreferrer">GitHub <Icon name="diagonal" size={17}/></a>
+                  </div>
                 </div>
               </article>
             ))}
@@ -185,14 +185,20 @@ export default function App() {
             </div>
             <h3 className="subheading">Products I’ve worked on</h3>
             <div className="product-grid">
-              {products.map(product => <article className="product-card" key={product.name}><p className="card-label">{product.tag}</p><h4>{product.name}</h4><p>{product.points[0]}</p><p className="stack">{product.stack}</p></article>)}
+              {products.map(product => <article className="product-card" key={product.name}><p className="card-label">{product.tag}</p><h4>{product.name}</h4><ul className="product-points">{product.points.map(point => <li key={point}>{point}</li>)}</ul><p className="stack">{product.stack}</p></article>)}
             </div>
           </div>
         </section>
         <section className="section wrap" id="skills">
-          <SectionTitle eyebrow="Toolbox" title="Technical skills" description="The technologies I use to build and maintain frontend products."/>
+          <SectionTitle eyebrow="Toolbox" title="Technical skills" description="Technologies and practices from my frontend work, projects, and backend exposure."/>
           <div className="skills-grid">
             {skillGroups.map(([title, skills]) => <article className="skill-card" key={title}><h3>{title}</h3><ul>{skills.map(skill => <li key={skill}>{skill}</li>)}</ul></article>)}
+          </div>
+          <div className="learning">
+            <SectionTitle eyebrow="Ongoing learning" title="Currently learning" description="Topics I’m exploring to deepen my understanding of application design and communication."/>
+            <div className="product-grid">
+              {learningTopics.map(([title, description]) => <article className="product-card" key={title}><h3>{title}</h3><p>{description}</p></article>)}
+            </div>
           </div>
         </section>
         <section className="section section--tinted" id="about">

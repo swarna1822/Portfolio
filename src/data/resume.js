@@ -28,14 +28,13 @@ export const experience = [
     dates: 'Oct 2025 – Oct 2026',
     accent: 'amber',
     points: [
-      'Built reusable React component libraries with built-in validation, improving UI consistency across apps.',
-      'Shipped large-scale React + TypeScript + Vite applications with better maintainability and developer velocity.',
-      'Improved Review Order page performance by 20% through frontend optimization and bottleneck analysis with Sentry and Lighthouse.',
-      'Improved order autosave with debouncing and field-source tracking, cutting redundant API calls by 40%.',
-      'Sped up large-dataset rendering with virtualization and fewer unnecessary re-renders.',
-      'Configured Sentry and OpenReplay, cutting time-to-reproduce production bugs by 30%.',
-      'Built real-time order notifications and review reminders using Pusher.',
-      'Wrote Jest and React Testing Library coverage, and paired with backend/QA on production issues.',
+      'Developed frontend features for Ella, an AI-powered order-entry platform, and WizOrder, a B2B order-management app, using React.js, TypeScript, Redux, and Material UI.',
+      'Improved Review Order page performance by 20% through frontend optimization and bottleneck analysis with Sentry, Google Lighthouse, and Chrome DevTools Performance.',
+      'Designed debounced autosave with field-source tracking for extracted, default, and AI-suggested values, cutting redundant API calls by 40%.',
+      'Implemented short polling on the submission page to track Ella’s workflow, with live status updates and handling for failures, timeouts, and retries.',
+      'Built user management features with three-tier role-based access across order listing, review, and submission workflows.',
+      'Built real-time notifications with Pusher, including active-tab alerts, toasts, sound, and five-minute review reminders.',
+      'Developed product-swap suggestions and document previews with PDF and image bounding-box overlays. Optimized API sequencing and investigated production issues with Sentry and OpenReplay.',
     ],
   },
   {
@@ -47,6 +46,8 @@ export const experience = [
     points: [
       'Migrated legacy Indian Railways FOIS systems to Angular 15 with REST APIs across Terminal, Rake, and Operations Control modules.',
       'Built a React Land Management System with role-based dashboards, geofencing, and a Node.js / Express / MySQL backend.',
+      'Implemented role-based login and access control for operational applications.',
+      'Collaborated with internal development teams and CRIS QA teams during user acceptance testing.',
     ],
   },
 ]
@@ -78,9 +79,10 @@ export const products = [
 export const projects = [
   {
     name: 'FlowBoard',
-    tag: 'Move work forward',
+    tag: 'Work status tracker',
     stack: 'React · TypeScript · Redux · Material UI',
     live_demo: 'https://flow-board-tau-snowy.vercel.app',
+    github: 'https://github.com/swarna1822/FlowBoard',
     points: [
       "Built a multi-project work-status tracker using React 19, TypeScript, Redux, Material UI, and React Router, deployed on Vercel",
       "Developed drag-and-drop Kanban boards with search, assignee, epic, and due-date filters, a backlog view, issue detail modal with comments and status updates, and issue creation",
@@ -94,6 +96,7 @@ export const projects = [
     tag: 'AI chat app',
     stack: 'React · TypeScript · Redux · Material UI',
     live_demo: 'https://pebble-ai-chat-app.vercel.app',
+    github: 'https://github.com/swarna1822/pebble-ai-chat-app',
     points: [
       "Built a browser-based AI chat app using React 18, TypeScript, and Material UI, supporting streamed responses from Google Gemini, Groq, and OpenRouter through OpenAI-compatible APIs",
       "Implemented response streaming using the Fetch API and ReadableStream, with Stop (AbortController), Regenerate, and error handling for invalid API keys, rate limits, and outdated model names",
@@ -145,4 +148,18 @@ export const education = [
     school: 'Sri Venkateshwara University, Tirupati',
     year: '2019',
   },
+]
+
+export const skillGroups = [
+  ['Languages', ['JavaScript (ES6+)', 'TypeScript', 'HTML5', 'CSS3']],
+  ['Frameworks & UI', ['React.js', 'Angular', 'Next.js', 'Redux', 'Material UI', 'Tailwind CSS', 'React Hooks', 'React Hook Form', 'React Router', 'React Query']],
+  ['APIs & data', ['REST APIs', 'Axios', 'JSON', 'AG Grid', 'AG Grid Tree Data']],
+  ['Testing & tools', ['Jest', 'React Testing Library', 'Git', 'GitHub', 'Postman', 'Jira', 'Lighthouse', 'Sentry', 'OpenReplay', 'Pendo', 'Pusher']],
+  ['Architecture & performance', ['Component architecture', 'State management', 'Lazy loading', 'Code splitting', 'Responsive design', 'Accessibility', 'Form validation', 'Performance optimization']],
+  ['Backend exposure', ['Node.js', 'Express.js', 'MySQL']],
+]
+
+export const learningTopics = [
+  ['System design', 'Learning system design fundamentals and how to reason about scalable applications.'],
+  ['API integrations', 'Exploring GraphQL, gRPC, short polling, WebSockets, and server-sent events.'],
 ]
