@@ -157,6 +157,11 @@ h3 { font-size: 26px; letter-spacing: -.045em; line-height: 1.2; }
 .skill-card h3 { font-size: 19px; margin-bottom: 14px; }
 .skill-card ul { display: flex; flex-wrap: wrap; gap: 7px; padding: 0; margin: 0; list-style: none; }
 .skill-card li { font-size: 12px; color: #c7c8db; border: 1px solid #3a3d53; border-radius: 7px; padding: 5px 8px; background: #222437; }
+.system-design-card { margin-top: 14px; }
+.system-design-card > h3 { font-size: 26px; margin-bottom: 20px; }
+.system-design-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 20px; }
+.system-design-grid > div { border-top: 1px solid var(--line); padding-top: 13px; }
+.system-design-grid h4 { font-size: 16px; color: var(--lavender); margin-bottom: 9px; }
 .about-copy { font-size: 19px; max-width: 530px; }
 .education h3 { font-size: 22px; margin-bottom: 16px; }
 .education__item { display: flex; gap: 16px; padding-block: 10px; }
@@ -170,6 +175,7 @@ h3 { font-size: 26px; letter-spacing: -.045em; line-height: 1.2; }
 .footer__inner { min-height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .footer a:hover { color: var(--accent); }
 @media (max-width: 900px) {
+  .system-design-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
   .wrap { width: min(100% - 48px, 1180px); }
   .nav { gap: 17px; }
   .hero__inner { min-height: 490px; }
@@ -181,6 +187,7 @@ h3 { font-size: 26px; letter-spacing: -.045em; line-height: 1.2; }
   .skills-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
 }
 @media (max-width: 680px) {
+  .system-design-grid { grid-template-columns: 1fr; }
   html { scroll-padding-top: 72px; }
   .wrap { width: calc(100% - 36px); }
   .header__inner { height: 64px; }

@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { education, experience, products, profile, projects, skillGroups } from './data/resume.js'
+import { education, experience, products, profile, projects, skillGroups, systemDesignGroups } from './data/resume.js'
 
 const currentYear = new Date().getFullYear()
 
@@ -194,6 +194,12 @@ export default function App() {
           <div className="skills-grid">
             {skillGroups.map(([title, skills]) => <article className="skill-card" key={title}><h3>{title}</h3><ul>{skills.map(skill => <li key={skill}>{skill}</li>)}</ul></article>)}
           </div>
+          <article className="skill-card system-design-card">
+            <h3>System design</h3>
+            <div className="system-design-grid">
+              {systemDesignGroups.map(([title, topics]) => <div key={title}><h4>{title}</h4><ul>{topics.map(topic => <li key={topic}>{topic}</li>)}</ul></div>)}
+            </div>
+          </article>
         </section>
         <section className="section section--tinted" id="about">
           <div className="wrap">

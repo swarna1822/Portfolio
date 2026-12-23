@@ -157,5 +157,18 @@ export const skillGroups = [
   ['Testing & tools', ['Jest', 'React Testing Library', 'Git', 'GitHub', 'Postman', 'Jira', 'Lighthouse', 'Sentry', 'OpenReplay', 'Pendo', 'Pusher']],
   ['Architecture & performance', ['State management', 'Lazy loading', 'Code splitting', 'Responsive design', 'Form validation']],
   ['Backend exposure', ['Node.js', 'Express.js', 'MySQL']],
-  ['System design', ['Frontend system design (FSD)', 'High-level design (HLD)', 'Low-level design (LLD)', 'Security', 'Performance optimization', 'Databases & caching', 'Accessibility', 'Atomic design', 'Component architecture', 'Application architecture', 'Scalable applications']],
+]
+
+export const systemDesignGroups = [
+  ['Architecture', ['Frontend system design (FSD)', 'High-level design (HLD)', 'Low-level design (LLD)', 'Application architecture', 'Component architecture', 'Modular architecture']],
+  ['Design systems', ['Atomic design', 'Component composition', 'Reusable components', 'Design systems']],
+  ['Rendering', ['CSR', 'SSR', 'SSG', 'ISR', 'Hydration']],
+  ['State management', ['Context API', 'Redux', 'Zustand', 'Server state']],
+  ['API integration', ['REST', 'GraphQL', 'gRPC', 'WebSockets', 'SSE', 'Polling']],
+  ['Performance', ['Code splitting', 'Lazy loading', 'Virtualization', 'Core Web Vitals']],
+  ['Data & caching', ['Databases', 'Browser caching', 'Query caching', 'Data fetching']],
+  ['Accessibility & responsive design', ['Semantic HTML', 'WCAG', 'Keyboard navigation', 'ARIA', 'Mobile-first design', 'Cross-browser support']],
+  ['Testing & observability', ['Unit testing', 'Integration testing', 'End-to-end testing', 'Monitoring', 'Logging', 'Performance tracking']],
+  ['Build & scalability', ['Vite', 'Webpack', 'CI/CD', 'Deployment', 'Micro-frontends', 'Monorepos', 'Shared libraries', 'Scalable applications']],
+  ['Other considerations', ['Security', 'Privacy']],
 ]
