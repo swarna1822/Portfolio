@@ -153,10 +153,9 @@ export const education = [
 export const skillGroups = [
   ['Languages', ['JavaScript (ES6+)', 'TypeScript', 'HTML5', 'CSS3']],
   ['Frameworks & UI', ['React.js', 'Angular', 'Next.js', 'Redux', 'Material UI', 'Tailwind CSS', 'React Hooks', 'React Hook Form', 'React Router', 'React Query']],
-  ['APIs & data', ['REST APIs', 'Axios', 'JSON', 'AG Grid', 'AG Grid Tree Data']],
+  ['APIs & data', ['REST APIs', 'GraphQL', 'gRPC', 'Axios', 'JSON', 'Short polling', 'WebSockets', 'Server-sent events', 'AG Grid', 'AG Grid Tree Data']],
   ['Testing & tools', ['Jest', 'React Testing Library', 'Git', 'GitHub', 'Postman', 'Jira', 'Lighthouse', 'Sentry', 'OpenReplay', 'Pendo', 'Pusher']],
   ['Architecture & performance', ['Component architecture', 'State management', 'Lazy loading', 'Code splitting', 'Responsive design', 'Accessibility', 'Form validation', 'Performance optimization']],
   ['Backend exposure', ['Node.js', 'Express.js', 'MySQL']],
   ['System design', ['System design fundamentals', 'Scalable applications']],
-  ['API integrations', ['GraphQL', 'gRPC', 'Short polling', 'WebSockets', 'Server-sent events']],
 ]
