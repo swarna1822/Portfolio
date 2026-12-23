@@ -1,6 +1,6 @@
 # Swarna Kumar Koppala — Portfolio
 
-Keyboard-inspired React portfolio for a frontend engineer resume.
+A responsive React portfolio featuring selected projects, professional experience, technical skills, and contact information.
 
 ## Run locally
 
@@ -9,9 +9,11 @@ npm install
 npm run dev
 ```
 
-Open the printed local URL (usually `http://localhost:5173`).
+## Verify
 
-## Notes
+```bash
+npm run lint
+npm run build
+```
 
-- LinkedIn is set from a public profile match.
-- GitHub currently points at `https://github.com/swarnakumark48` based on the resume email. Update `src/data/resume.js` if your username is different.
+Portfolio content lives in `src/data/resume.js`. The interface uses responsive CSS and inline SVG illustrations in `src/App.jsx`.
