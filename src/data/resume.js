@@ -169,6 +169,6 @@ export const systemDesignGroups = [
   ['Data & caching', ['Databases', 'Browser caching', 'Query caching', 'Data fetching']],
   ['Accessibility & responsive design', ['Semantic HTML', 'WCAG', 'Keyboard navigation', 'ARIA', 'Mobile-first design', 'Cross-browser support']],
   ['Testing & observability', ['Unit testing', 'Integration testing', 'End-to-end testing', 'Monitoring', 'Logging', 'Performance tracking']],
-  ['Build & scalability', ['Vite', 'Webpack', 'CI/CD', 'Deployment', 'Micro-frontends', 'Monorepos', 'Shared libraries', 'Scalable applications']],
+  ['Build & scalability', ['Vite', 'Webpack', 'CI/CD', 'Deployment', 'Monorepos', 'Shared libraries', 'Scalable applications']],
   ['Other considerations', ['Security', 'Privacy']],
 ]
